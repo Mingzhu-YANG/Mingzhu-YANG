@@ -6,7 +6,7 @@
 I am a Biological Sciences PhD student in University of Bristol. (2023.9-2027.9)
 
 
-I mainly work on phylogenomics, early animnal evolution, animal tree of life.
+I mainly work on phylogenomics, early animal evolution, animal tree of life.
 
 
 - 😄 Pronouns: She/her

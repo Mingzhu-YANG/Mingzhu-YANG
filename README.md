@@ -11,5 +11,5 @@ I mainly work on phylogenomics, early animal evolution, animal tree of life.
 
 - 😄 Pronouns: She/her
 - 🔭 I’m currently working on phylogeny of Brachiopoda
-- 📫 How to reach me: unkown
+- 📫 How to reach me: qw23953@bristol.ac.uk
 - 💬 Ask me about ...
